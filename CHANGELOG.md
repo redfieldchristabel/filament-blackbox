@@ -2,6 +2,12 @@
 
 All notable changes to `filament-blackbox` will be documented in this file.
 
+## Unreleased
+
+### Changed
+
+* CI: every GitHub Action is pinned to a full commit SHA (version kept as a comment), `actions/checkout` moves to v7 and `dependabot/fetch-metadata` to v3; Dependabot now also watches the npm build dependencies, and both ecosystems wait 7 days (14 for major versions) before proposing an update
+
 ## v0.0.13 - 2026-11-18
 
 ### Fixed
