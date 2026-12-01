@@ -25,7 +25,7 @@ it('opens the Blackbox slide-over for an audited record', function () {
 
     expect($action->isModalSlideOver())->toBeTrue();
 
-    $content = (string) $action->getModalContent();
+    $content = blackboxSlideOverHtml($component);
 
     expect($content)
         ->toContain('AuditedPost #' . $this->post->id)

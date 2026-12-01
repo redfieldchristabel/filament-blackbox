@@ -21,7 +21,7 @@ beforeEach(function () {
 
 it('survives a Livewire update after the first render of the slide-over', function () {
     // Any Livewire update after the first render (its very first `perPage`
-    // change included — the empty timeline MIS reported when opening the
+    // change included — the empty timeline seen when opening the
     // slide-over and paging) re-runs the component's render, and without the
     // Filament contracts it threw:
     // `Schema::make(): Argument #1 ($livewire) must be of type ?HasSchemas`.
@@ -45,7 +45,7 @@ it('renders the next page when the slide-over loads more', function () {
 });
 
 it('shows the audits when perPage is set as the first interaction on a fresh slide-over', function () {
-    // MIS I-0005: the first `perPage` change IS the slide-over's first
+    // The first `perPage` change IS the slide-over's first
     // Livewire update cycle, so the empty timeline is the user-visible effect
     // of that first update failing on the missing-contract
     // Schema::make TypeError, like every other update. This

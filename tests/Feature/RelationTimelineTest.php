@@ -18,7 +18,7 @@ beforeEach(function () {
     $this->timeline = function (AuditedPost $record): string {
         $component = Livewire::test(BlackboxActionHost::class, ['record' => $record])->mountAction('blackbox');
 
-        return (string) $component->instance()->getMountedAction()->getModalContent();
+        return blackboxSlideOverHtml($component);
     };
 
     $this->post = AuditedPost::create(['title' => 'Timeline post']);

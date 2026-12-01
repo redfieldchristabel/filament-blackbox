@@ -46,7 +46,7 @@ it('renders the slide-over timeline for a contract-only audit model', function (
     $component = Livewire::test(BlackboxActionHost::class, ['record' => $this->post])
         ->mountAction('blackbox');
 
-    $content = (string) $component->instance()->getMountedAction()->getModalContent();
+    $content = blackboxSlideOverHtml($component);
 
     expect($content)
         ->toContain('AuditedPost #' . $this->post->id)
@@ -132,7 +132,7 @@ it('renders the page and slide-over when the audit model renames its timestamp c
 
     $component = Livewire::test(BlackboxActionHost::class, ['record' => $post])->mountAction('blackbox');
 
-    $content = (string) $component->instance()->getMountedAction()->getModalContent();
+    $content = blackboxSlideOverHtml($component);
 
     expect($content)
         ->toContain('Original title')
@@ -182,7 +182,7 @@ it('does not show excluded values of a legacy row in the slide-over', function (
 
     $component = Livewire::test(BlackboxActionHost::class, ['record' => $account])->mountAction('blackbox');
 
-    $content = (string) $component->instance()->getMountedAction()->getModalContent();
+    $content = blackboxSlideOverHtml($component);
 
     expect($content)
         ->toContain('Old Name')
