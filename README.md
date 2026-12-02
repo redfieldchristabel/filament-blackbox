@@ -7,6 +7,8 @@
 
 
 
+![Blackbox: open any record's audit timeline in a slide-over, right from your Filament table](images/blackbox-preview.gif)
+
 A professional-grade auditing UI for Filament PHP. Transform raw laravel-auditing data into a powerful, centralized 'Blackbox' flight recorder with beautiful diffs, relationship-aware timelines, and advanced filtering.
 
 Supports Filament 5.11 and later releases within the 5.x major (`filament/filament: ^5.11`).
@@ -144,11 +146,27 @@ $panel
 
 ## Screenshots
 
-![Black Box Overview](images/Screenshot%202026-03-30%20at%2010-03-28%20Black%20Box%20-%20SISPAA.png)
-![User Audit List](images/Screenshot%202026-03-30%20at%2010-04-27%20Users%20-%20SISPAA.png)
-![User Audit Detail](images/Screenshot%202026-03-30%20at%2010-05-00%20Users%20-%20SISPAA.png)
-![Black Box Timeline](images/Screenshot%202026-03-30%20at%2010-05-16%20Black%20Box%20-%20SISPAA.png)
+**The Black Box page:** every audit in one timeline, filtered by user, resource type, event and date.
 
+![The Black Box page with its filters and timeline](images/blackbox-page.png)
+
+**The slide-over:** add `BlackboxAction` to any table or page to see one record's history, including its related models.
+
+![The Blackbox slide-over opened from a resource table](images/blackbox-slideover.png)
+
+**Clear diffs:** old and new values side by side for each changed attribute.
+
+![An updated audit showing old and new values](images/blackbox-diff.png)
+
+**Revert and Recover:** a preview of exactly what will change before anything is saved.
+
+![The Revert confirmation with a preview of the change](images/blackbox-revert.png)
+
+**Dark mode** works out of the box.
+
+![The slide-over in dark mode](images/blackbox-dark.png)
+
+> The screenshots come from a small demo app with made-up data. To run it yourself: `tools/demo/run.sh` (needs Docker).
 
 ### Soft Deletes & Recovery
 

@@ -8,6 +8,7 @@ All notable changes to `filament-blackbox` will be documented in this file.
 
 * CI: every GitHub Action is pinned to a full commit SHA (version kept as a comment), `actions/checkout` moves to v7 and `dependabot/fetch-metadata` to v3; Dependabot now also watches the npm build dependencies, and both ecosystems wait 7 days (14 for major versions) before proposing an update
 * Tests: the slide-over assertions read the modal HTML from the Livewire update that mounted the action, instead of rendering the modal content again after that request. Filament 5.12 refuses a nested Livewire mount outside of its panel context with a 404, which broke 10 tests on the latest dependencies; the slide-over itself was not affected
+* Docs: the README opens with an animated preview, and the screenshots are new, taken from a demo app with made-up data (`tools/demo`, not shipped with the package)
 
 ## v0.0.13 - 2026-11-18
 
